@@ -18,6 +18,9 @@
 Explore Dicoding events, discover upcoming, and past events with ease
 </h3>
 
+## 🚀 Overview
+
+Divenzz is an android application that enables users explore Dicoding event. This project was developed for educational and portfolio purposes only.
 
 ## 🌟 Features
 
@@ -28,10 +31,10 @@ Explore Dicoding events, discover upcoming, and past events with ease
 - Dark and light mode support
 - Event daily notifications
 
-## 🛠️ Tech Stack
+## 📌 API Attribution
 
-- Android Native
-- Error handling & loading states
+This project use API provided by [Dicoding Indonesia](https://dicoding.com/).
+All rights to the API and its associated resources belong to [Dicoding Indonesia](https://dicoding.com/).
 
 ## 📸 Screenshots
 
