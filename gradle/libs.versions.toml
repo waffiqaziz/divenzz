@@ -37,7 +37,7 @@ okhttp = "5.5.1"
 
 # Image Loading
 glide = "5.0.9"
-activity = "1.13.0"
+activity = "1.13.1"
 
 markwon = "4.6.2"
 
